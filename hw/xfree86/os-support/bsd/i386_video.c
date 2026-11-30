@@ -141,6 +141,7 @@ checkDevMem(Bool warn)
 #endif
 }
 
+#ifdef XSERVER_LIBPCIACCESS
 void
 xf86OSInitVidMem(VidMemInfoPtr pVidMem)
 {
@@ -150,6 +151,7 @@ xf86OSInitVidMem(VidMemInfoPtr pVidMem)
 
     pVidMem->initialised = TRUE;
 }
+#endif
 
 #ifdef USE_I386_IOPL
 /***************************************************************************/

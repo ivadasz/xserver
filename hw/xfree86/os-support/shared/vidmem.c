@@ -41,6 +41,7 @@
 
 static VidMemInfo vidMemInfo = { FALSE, };
 
+#ifdef XSERVER_LIBPCIACCESS
 void
 xf86InitVidMem(void)
 {
@@ -49,3 +50,4 @@ xf86InitVidMem(void)
         xf86OSInitVidMem(&vidMemInfo);
     }
 }
+#endif
