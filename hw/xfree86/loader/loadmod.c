@@ -519,7 +519,7 @@ LoaderListDir(const char *subdir, const char **patternlist)
     int len = 0;
     const char **ret = NULL;
     int subdirlen = strlen(subdir);
-    for (int i = 0; i < sizeof(stdSubdirs) / sizeof(*stdSubdirs); i++) {
+    for (int i = 0; stdSubdirs[i]; i++) {
         int prefixsize = sizeof(stdSubdirs[i]);
         char* dir = malloc(prefixsize + subdirlen);
         if (!dir) {
